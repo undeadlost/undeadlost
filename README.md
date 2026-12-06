@@ -26,7 +26,7 @@ me and my lil [brothr](https://github.com/funfettis)
 
 
 
-https://github.com/user-attachments/assets/774c8836-d322-4527-bc35-df81f8d1e2d8
+https://github.com/user-attachments/assets/4c7c3632-b316-4e91-996c-1a928dea4162
 
 </p>
 <div align="center">
